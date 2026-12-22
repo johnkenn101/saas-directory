@@ -67,6 +67,7 @@ Increase visibility for AI startups and AI-powered SaaS products.
 * [AI For Developers](https://aifordevelopers.org/) - Curated AI APIs, SDKs, and developer tools.
 * [There's An AI For That](https://theresanaiforthat.com/) - One of the largest AI tool directories.
 * [Future Tools](https://futuretools.io/) - Discover trending AI products and services.
+* [Tool Index](https://toolindex.net/) - Curated directory of AI tools, SaaS and developer software.
 * [Toolkitly](https://www.toolkitly.com/) - AI, productivity, and technology tools directory.
 
 ---
