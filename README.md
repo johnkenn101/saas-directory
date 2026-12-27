@@ -52,6 +52,7 @@ Perfect for launching products, gathering feedback, and finding early adopters.
 * [BetaList](https://www.betalist.com/) - Showcase early-stage startups to thousands of tech enthusiasts.
 * [Indie Hackers](https://www.indiehackers.com/) - Community of SaaS founders, solopreneurs, and makers.
 * [StartupBase](https://startupbase.io/) - Directory for startups and product launches.
+* [CodeTrendy](https://codetrendy.com/) - Directory for new startups, dev tools, and online products.
 * [Launching Next](https://www.launchingnext.com/) - Promote your startup to early adopters.
 * [SideProjectors](https://www.sideprojectors.com/) - Marketplace for side projects and startups.
 * [IndieProducts](https://www.indieproducts.io/) - Directory for indie makers and bootstrapped businesses.
